@@ -84,7 +84,7 @@
 			'<div class="wrap"><div>' +
 			'<h1>O Ragnarok que você conhece,<br>em <span>HD-2D</span>.</h1>' +
 			'<p class="lead">Thor Project é um remake do Ragnarok Online feito na Unreal Engine 5, com servidor próprio, visual novo, interface nova e sistemas que o RO nunca teve: árvores de talento, profissões, Códice de Mímir e muito mais.</p>' +
-			'<div class="btns"><a class="btn main" href="#/instalar">Como instalar</a><a class="btn" href="#/conta">Criar minha conta</a><a class="btn" href="#/talentos">Ver os talentos</a></div>' +
+			'<div class="btns"><a class="btn main" href="#/instalar">Como instalar</a><a class="btn" href="#/conta">Criar minha conta</a><a class="btn" href="#/talentos">Ver os talentos</a><a class="btn" href="https://www.youtube.com/channel/UCmr88ij8mF-lviHi0ru9C0g" target="_blank" rel="noopener">Canal no YouTube</a></div>' +
 			'<div class="badges"><span class="badge">Open Beta <b>EXP 45x</b></span><span class="badge">Renewal até <b>transclasse</b></span><span class="badge"><b>18</b> árvores de talento</span><span class="badge"><b>5</b> profissões</span><span class="badge">Interface em inglês</span></div>' +
 			'</div><img class="logo" src="img/avatar_thor_400.png" alt="Logo do Thor Project"></div>';
 		root.appendChild(hero);
@@ -170,7 +170,7 @@
 	function Midia() {
 		var w = page();
 		w.appendChild(h('h1', null, ['Vídeos e imagens']));
-		w.appendChild(h('p', { class: 'sub' }, ['O jogo em movimento. Clique nas imagens para ampliar.']));
+		w.appendChild(h('p', { class: 'sub', html: 'O jogo em movimento. Clique nas imagens para ampliar. Mais vídeos e novidades no nosso <a href="https://www.youtube.com/channel/UCmr88ij8mF-lviHi0ru9C0g" target="_blank" rel="noopener">canal no YouTube</a>.' }));
 		var m = h('div', { class: 'media' });
 		(MEDIA.videos || []).forEach(function (v) { m.appendChild(mediaCard(v)); });
 		w.appendChild(m);
