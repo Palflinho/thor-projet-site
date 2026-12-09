@@ -87,6 +87,11 @@
 			'<div class="btns"><a class="btn main" href="#/instalar">Como instalar</a><a class="btn" href="#/conta">Criar minha conta</a><a class="btn" href="#/talentos">Ver os talentos</a><a class="btn" href="https://www.youtube.com/channel/UCmr88ij8mF-lviHi0ru9C0g" target="_blank" rel="noopener">Canal no YouTube</a></div>' +
 			'<div class="badges"><span class="badge">Open Beta <b>EXP 45x</b></span><span class="badge">Renewal até <b>transclasse</b></span><span class="badge"><b>18</b> árvores de talento</span><span class="badge"><b>5</b> profissões</span><span class="badge">Interface em inglês</span></div>' +
 			'</div><img class="logo" src="img/avatar_thor_400.png" alt="Logo do Thor Project"></div>';
+		// chamada do Open Beta (data fixa: 11/12/2026)
+		var dias = Math.ceil((new Date(2026, 11, 11) - new Date(new Date().setHours(0, 0, 0, 0))) / 86400000);
+		var msg = dias > 1 ? 'Faltam <b>' + dias + ' dias</b>' : dias === 1 ? '<b>É amanhã!</b>' : dias === 0 ? '<b>É hoje!</b>' : '<b>O Open Beta já começou!</b>';
+		root.appendChild(h('div', { class: 'betabar' }, [h('div', { class: 'wrap', html:
+			'<span class="pulse"></span><span><b>OPEN BETA dia 11/12</b> · ' + msg + ' · EXP 45x · <a href="#/instalar">instale agora</a> e <a href="#/conta">crie a sua conta</a> pelo Discord</span>' })]));
 		root.appendChild(hero);
 
 		var w = h('div', { class: 'wrap' });
