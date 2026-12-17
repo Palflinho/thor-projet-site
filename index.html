@@ -1,41 +1,195 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thor Project: Ragnarok Online em HD-2D</title>
-<meta name="description" content="Thor Project é um remake HD-2D do Ragnarok Online em Unreal Engine 5, com servidor próprio, árvores de talento, profissões e sistemas novos.">
-<link rel="icon" href="img/avatar_thor_150.png">
-<link rel="stylesheet" href="css/app.css">
+<title>Thor Project · A classic MMORPG reborn in HD-2D</title>
+<meta name="description" content="Thor Project is a free, non-profit fan project: a classic MMORPG rebuilt in HD-2D with Unreal Engine 5 and its own server. Talent trees for every class, professions, pets that fight beside you and role-based dungeons. No cash shop. Open Beta now.">
+<link rel="canonical" href="https://palflinho.github.io/thor-projet-site/">
+<link rel="alternate" hreflang="en" href="https://palflinho.github.io/thor-projet-site/">
+<link rel="alternate" hreflang="pt-BR" href="https://palflinho.github.io/thor-projet-site/pt/">
+<link rel="alternate" hreflang="x-default" href="https://palflinho.github.io/thor-projet-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thor Project">
+<meta property="og:title" content="Thor Project · A classic MMORPG reborn in HD-2D">
+<meta property="og:description" content="Thor Project is a free, non-profit fan project: a classic MMORPG rebuilt in HD-2D with Unreal Engine 5 and its own server. Talent trees for every class, professions, pets that fight beside you and role-based dungeons. No cash shop. Open Beta now.">
+<meta property="og:url" content="https://palflinho.github.io/thor-projet-site/">
+<meta property="og:image" content="https://palflinho.github.io/thor-projet-site/img/og_image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080b16">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="preload" as="image" href="img/hero_1920.webp" imagesrcset="img/hero_1100.webp 1100w, img/hero_1920.webp 1920w" imagesizes="100vw">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Thor Project","url":"https://palflinho.github.io/thor-projet-site/","image":"https://palflinho.github.io/thor-projet-site/img/og_image.jpg","gamePlatform":"Windows","applicationCategory":"Game","genre":["MMORPG"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Thor Project is a free, non-profit fan project: a classic MMORPG rebuilt in HD-2D with Unreal Engine 5 and its own server. Talent trees for every class, professions, pets that fight beside you and role-based dungeons. No cash shop. Open Beta now."}</script>
 </head>
-<body>
+<body id="top" data-root="">
+<a class="skip" href="#main">Skip to content</a>
 <header class="nav">
 	<div class="wrap">
-		<a class="brand" href="#/"><img src="img/avatar_thor_150.png" alt=""><b>THOR PROJECT</b></a>
-		<button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+		<a class="brand" href="#top"><img src="img/logo_96.webp" alt="" width="36" height="36">THOR PROJECT</a>
+		<button class="burger" id="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false">&#9776;</button>
 		<nav id="menu">
-			<a href="#/" data-r="">Início</a>
-			<a href="#/novidades" data-r="novidades">Novidades</a>
-			<a href="#/diferencas" data-r="diferencas">Diferenças</a>
-			<a href="#/talentos" data-r="talentos">Talentos</a>
-			<a href="#/profissoes" data-r="profissoes">Profissões</a>
-			<a href="#/midia" data-r="midia">Vídeos</a>
-			<a href="#/instalar" data-r="instalar">Instalar</a>
-			<a href="#/conta" data-r="conta">Criar conta</a>
-			<a href="#/faq" data-r="faq">FAQ</a>
-			<a href="https://www.youtube.com/channel/UCmr88ij8mF-lviHi0ru9C0g" target="_blank" rel="noopener">YouTube</a>
+			<a href="#features">Features</a>
+			<a href="talents.html">Talents</a>
+			<a href="professions.html">Professions</a>
+			<a href="#media">Media</a>
+			<a href="#play">How to play</a>
+			<a href="#faq">FAQ</a>
+			<span class="lang" role="group" aria-label="Language"><a href="#" hreflang="en" class="cur">EN</a><a href="pt/" hreflang="pt">PT</a></span>
+			<a class="btn discord" href="https://discord.gg/uRQegcCYSs" data-discord target="_blank" rel="noopener">Join the Discord</a>
 		</nav>
 	</div>
 </header>
-<main id="app"></main>
+<main id="main">
+<section class="hero">
+	<div class="hero-bg"><img src="img/hero_1920.webp" srcset="img/hero_1100.webp 1100w, img/hero_1920.webp 1920w" sizes="100vw" alt="" fetchpriority="high"></div>
+	<div class="wrap">
+		<span class="pill"><span class="dot"></span><b>Open Beta</b> · free to play · no cash shop</span>
+		<h1>A classic MMORPG,<br><em>reborn in <span class="nw">HD-2D.</span></em></h1>
+		<p class="lead">Thor Project is a brand-new game client built in Unreal Engine 5, running on its own server. 2D sprites in a lit 3D world, weather that moves with the server, and systems the original game never had.</p>
+		<div class="btns">
+			<a class="btn discord" href="https://discord.gg/uRQegcCYSs" data-discord target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7ZM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Join the Discord to play</a>
+			<a class="btn" href="#trailer">&#9654;&nbsp; Watch the trailer</a>
+		</div>
+		<p class="small">Free · Windows 10/11 · The download link is shared on our Discord.</p>
+	</div>
+</section>
+
+<div class="wrap">
+	<div class="stats reveal">
+		<div><b>18</b><span>classes with their own talent trees</span></div>
+		<div><b>33</b><span>talent points per character</span></div>
+		<div><b>5</b><span>professions to choose from</span></div>
+		<div><b>6</b><span>player dungeons built around roles</span></div>
+	</div>
+
+	<section class="sec" id="trailer">
+		<div class="sec-head reveal"><span class="eyebrow">Trailer</span><h2>See it in motion</h2><p>Cities, weather, new skill animations and the new interface, captured in game.</p></div>
+		<div class="trailer reveal">
+			<img src="img/shots/rain_1280.webp" alt="" loading="lazy" width="1280" height="720">
+			<button type="button"><span><i></i><b data-label data-nochannel="Watch on our YouTube channel">Play the trailer</b></span></button>
+		</div>
+	</section>
+
+	<section class="sec" id="features">
+		<div class="sec-head reveal"><span class="eyebrow">What makes Thor different</span><h2>Familiar roots. A world of its own.</h2><p>The classes, maps and skills you remember are the foundation. On top of them, Thor has its own look and its own systems, all decided by the server.</p></div>
+
+		<div class="feature reveal">
+			<figure class="shot" data-zoom="img/shots/knight_bone_1280.webp"><img src="img/shots/knight_bone_1280.webp" srcset="img/shots/knight_bone_640.webp 640w, img/shots/knight_bone_1280.webp 1280w" sizes="(max-width:1020px) 100vw, 640px" alt="A Knight on Peco Peco in the desert, under real-time shadows" loading="lazy" decoding="async" width="1280" height="720"></figure>
+			<div><span class="eyebrow">HD-2D presentation</span><h3>Hand-lit worlds with real depth</h3><p>Sprites live inside a 3D world lit in real time. Every scene gets shadows, depth of field and its own atmosphere.</p><ul><li>Day and night cycle, rain, fog, snow and sandstorms decided by the server</li><li>New skill animations for the main classes, tested by day and by night</li><li>Portals turned into soft columns of light</li></ul></div>
+		</div>
+		<div class="feature flip reveal">
+			<figure class="shot" data-zoom="img/shots/talents_1280.webp"><img src="img/shots/talents_1280.webp" srcset="img/shots/talents_640.webp 640w, img/shots/talents_1280.webp 1280w" sizes="(max-width:1020px) 100vw, 640px" alt="The talent window in game" loading="lazy" decoding="async" width="1280" height="720"></figure>
+			<div><span class="eyebrow">Talent trees</span><h3>Build your class, not just your stats</h3><p>Every class has four talent trees (Ninja and Super Novice have five). Talents change and strengthen the skills you already know instead of replacing them.</p><ul><li>33 points: 21 up to level 99 and 12 more from level 101 to 123</li><li>Master talents evolve a skill. Example: Brandish Spear becomes <i>Gale</i>, a 5-cell line that knocks enemies back</li><li>Upper layers open in the transcendent class</li></ul><a class="link" href="talents.html">Explore every talent tree</a></div>
+		</div>
+		<div class="feature reveal">
+			<figure class="shot" data-zoom="img/shots/town_1280.webp"><img src="img/shots/town_1280.webp" srcset="img/shots/town_640.webp 640w, img/shots/town_1280.webp 1280w" sizes="(max-width:1020px) 100vw, 640px" alt="The city square with the new interface" loading="lazy" decoding="async" width="1280" height="720"></figure>
+			<div><span class="eyebrow">Professions</span><h3>One profession per character, for good</h3><p>From base level 45, any class can learn a profession from the five masters in town. Each one has levels 1 to 50, its own 25-point tree and milestones.</p><ul><li><b>Squire</b> keeps the party going with campfires and food</li><li><b>Tamer</b> raises, trains and evolves pets · <b>Enchanter</b> works cards, Synthesis and Grade</li><li><b>Explorer</b> hunts rare monsters and treasure · <b>Scribe</b> writes skills onto scrolls</li></ul><a class="link" href="professions.html">See the professions</a></div>
+		</div>
+
+		<div class="grid g4 reveal">
+			<div class="card"><div class="ico">&#128062;</div><h3>Pets that fight with you</h3><p>Your pet is a real companion: two active skills, a passive, a hidden technique, its own level, XP and loyalty, and evolutions.</p></div>
+			<div class="card"><div class="ico">&#128737;</div><h3>Dungeons built around roles</h3><p>Instanced dungeons for 6 players: 1 tank, 1 to 2 supports and 3 to 4 damage dealers, with mechanics for each role.</p></div>
+			<div class="card"><div class="ico">&#128214;</div><h3>Codex of Mimir</h3><p>An account-wide book of monsters and items. Every species you defeat unlocks entries and Knowledge Points for permanent passives.</p></div>
+			<div class="card"><div class="ico">&#128142;</div><h3>Synthesis and Grade</h3><p>Gear can roll random options (Synthesis) and climb in Grade. Synthesis stones drop from rare monsters and MVPs.</p></div>
+			<div class="card"><div class="ico">&#11088;</div><h3>Elite monsters</h3><p>Any common monster has a small chance to spawn as an Elite: stronger, with special drops. The server announces when one appears.</p></div>
+			<div class="card"><div class="ico">&#127918;</div><h3>Modern interface and controls</h3><p>A redesigned HUD with selectable themes, a round minimap and a gear comparer. Play with mouse, WASD or a gamepad.</p></div>
+			<div class="card"><div class="ico">&#127993;</div><h3>Training Grounds</h3><p>Every new character starts with a 5-stage tutorial. You can go back any time with <code>@treino</code>.</p></div>
+			<div class="card"><span class="tag soon">In development</span><div class="ico">&#9876;</div><h3>Next: first raid and new classes</h3><p>A 6-player raid in three phases is in development, along with two new classes: Shaman and Dark Knight.</p></div>
+		</div>
+
+		<div class="fair reveal"><div class="seal">NO<br>CASH<br>SHOP</div><div><h3>No cash shop. No premium currency. Ever.</h3><p>Nothing in Thor is sold for real money. The kind of items other servers sell are earned here, as rewards from dungeons, MVPs and quests.</p></div></div>
+	</section>
+
+	<section class="sec" id="media">
+		<div class="sec-head reveal"><span class="eyebrow">Gallery</span><h2>Straight from the game</h2><p>Every image here is an in-game capture. Click any picture to enlarge it.</p></div>
+		<div class="gallery reveal">
+			<figure class="big" data-zoom="img/shots/knight_desert_1280.webp"><img src="img/shots/knight_desert_640.webp" srcset="img/shots/knight_desert_640.webp 640w, img/shots/knight_desert_1280.webp 1280w" sizes="(max-width:640px) 100vw, 600px" alt="A Knight on Peco Peco in the desert, under real-time shadows" loading="lazy" decoding="async"><figcaption>A Knight on Peco Peco in the desert, under real-time shadows</figcaption></figure>
+			<figure data-zoom="img/shots/knight_aura_1280.webp"><img src="img/shots/knight_aura_640.webp" srcset="img/shots/knight_aura_640.webp 640w, img/shots/knight_aura_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="Aura Blade, one of the redrawn skill effects" loading="lazy" decoding="async"><figcaption>Aura Blade, one of the redrawn skill effects</figcaption></figure>
+			<figure data-zoom="img/shots/knight_charge_1280.webp"><img src="img/shots/knight_charge_640.webp" srcset="img/shots/knight_charge_640.webp 640w, img/shots/knight_charge_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="Charge Attack" loading="lazy" decoding="async"><figcaption>Charge Attack</figcaption></figure>
+			<figure data-zoom="img/shots/rain_1280.webp"><img src="img/shots/rain_640.webp" srcset="img/shots/rain_640.webp 640w, img/shots/rain_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="Rain over the city at night, with puddles and dynamic light" loading="lazy" decoding="async"><figcaption>Rain over the city at night, with puddles and dynamic light</figcaption></figure>
+			<figure data-zoom="img/shots/fog_1280.webp"><img src="img/shots/fog_640.webp" srcset="img/shots/fog_640.webp 640w, img/shots/fog_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="Fog and depth of field in the forest" loading="lazy" decoding="async"><figcaption>Fog and depth of field in the forest</figcaption></figure>
+			<figure class="big" data-zoom="img/shots/talents_1280.webp"><img src="img/shots/talents_640.webp" srcset="img/shots/talents_640.webp 640w, img/shots/talents_1280.webp 1280w" sizes="(max-width:640px) 100vw, 600px" alt="The talent window in game" loading="lazy" decoding="async"><figcaption>The talent window in game</figcaption></figure>
+			<figure data-zoom="img/shots/town_1280.webp"><img src="img/shots/town_640.webp" srcset="img/shots/town_640.webp 640w, img/shots/town_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="The city square with the new interface" loading="lazy" decoding="async"><figcaption>The city square with the new interface</figcaption></figure>
+			<figure data-zoom="img/shots/codex_1280.webp"><img src="img/shots/codex_640.webp" srcset="img/shots/codex_640.webp 640w, img/shots/codex_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="Codex of Mimir" loading="lazy" decoding="async"><figcaption>Codex of Mimir</figcaption></figure>
+			<figure data-zoom="img/shots/equip_1280.webp"><img src="img/shots/equip_640.webp" srcset="img/shots/equip_640.webp 640w, img/shots/equip_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="The new equipment window" loading="lazy" decoding="async"><figcaption>The new equipment window</figcaption></figure>
+			<figure data-zoom="img/shots/dialog_1280.webp"><img src="img/shots/dialog_640.webp" srcset="img/shots/dialog_640.webp 640w, img/shots/dialog_1280.webp 1280w" sizes="(max-width:640px) 50vw, 300px" alt="Talking to an NPC" loading="lazy" decoding="async"><figcaption>Talking to an NPC</figcaption></figure>
+		</div>
+	</section>
+
+	<section class="sec" id="server">
+		<div class="sec-head reveal"><span class="eyebrow">The server</span><h2>Server details</h2><p>A Renewal server. Everything Thor adds is decided by the server; the client only shows it.</p></div>
+		<div class="grid g2 reveal">
+			<div class="box"><table>
+				<tr><th colspan="2">Overview</th></tr>
+				<tr><td>Mode</td><td class="num">Renewal</td></tr>
+				<tr><td>Max level</td><td class="num">Base 125 / Job 70</td></tr>
+				<tr><td>Max stats</td><td class="num">110</td></tr>
+				<tr><td>Classes</td><td>Up to transcendent classes, plus the expanded classes (Ninja, Gunslinger, Taekwon, Soul Linker, Super Novice). No 3rd classes.</td></tr>
+				<tr><td>War of Emperium / PvP</td><td>Not for now</td></tr>
+				<tr><td>Client</td><td>Unreal Engine 5 (Windows)</td></tr>
+			</table></div>
+			<div><div class="box"><table>
+				<tr><th>Rates</th><th>Open Beta</th><th>After beta</th></tr>
+				<tr><td>Base, job and quest EXP</td><td class="num">45x</td><td class="num">20x</td></tr>
+				<tr><td>Common drops</td><td class="num">20x</td><td class="num">1x</td></tr>
+				<tr><td>MVP drops</td><td class="num">20x</td><td class="num">20x</td></tr>
+				<tr><td>MVP cards</td><td class="num">1x</td><td class="num">1x</td></tr>
+			</table></div>
+			<p class="note">Open Beta rates apply only during the beta. Any change is announced on Discord.</p></div>
+		</div>
+	</section>
+
+	<section class="sec" id="play">
+		<div class="sec-head reveal"><span class="eyebrow">How to play</span><h2>From zero to your first login</h2><p>It takes about 15 minutes. Thor does not distribute any original game files: it reads art and sound from your own install of the original game.</p></div>
+		<ol class="steps reveal">
+			<li><b>Install the original client</b>Install Ragnarok Online from its official site (free). iRO is recommended; LATAM also works. You don't need to play there, just the installed folder with <code>data.grf</code>.</li>
+			<li><b>Join our Discord</b>Accounts are created on Discord: type <code>/conta criar</code> in the account channel and the bot opens a private form for your username and password.</li>
+			<li><b>Get the installer</b>The installer link (about 1.7 GB) is pinned on the Discord. Windows may warn that the file is new and unsigned: click "More info" and "Run anyway".</li>
+			<li><b>Open the launcher and play</b>The first time, point it to the folder from step 1. After that, the launcher downloads only what changed in each update.</li>
+		</ol>
+		<div class="btns reveal"><a class="btn discord" href="https://discord.gg/uRQegcCYSs" data-discord target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7ZM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Join the Discord</a></div>
+	</section>
+
+	<section class="sec" id="faq">
+		<div class="sec-head reveal"><span class="eyebrow">FAQ</span><h2>Questions</h2></div>
+		<div class="faq reveal">
+			<details><summary>Is it free?</summary><p>Yes. Thor Project is free to play and non-profit. There is no cash shop and nothing is sold for real money.</p></details>
+			<details><summary>Do I need to buy the original game?</summary><p>No. You only need the official client installed (it is free) so Thor can read the art and sound. You don't need an account there.</p></details>
+			<details><summary>Which language is the game in?</summary><p>The in-game interface is in English. This site is in English and Portuguese.</p></details>
+			<details><summary>What do I need to run it?</summary><p>Windows 10 or 11 (64-bit), the original client installed, about 1.7 GB for the installer and a stable connection. Video card and memory requirements are being measured during the beta.</p></details>
+			<details><summary>Will my progress be wiped after the beta?</summary><p>The beta is for testing: the server may restart and test data may be cleared. Any wipe will be announced on Discord ahead of time.</p></details>
+			<details><summary>Can I have several characters?</summary><p>Yes. One account holds several characters, and each one chooses its gender at creation.</p></details>
+			<details><summary>I found a bug. What now?</summary><p>Post it in the bugs channel on Discord: what happened, where, and what you were doing. Screenshots help a lot.</p></details>
+			<details><summary>The game won't connect.</summary><p>Make sure the launcher finished updating and that your username and password are right. The server may also be restarting; try again in a minute and tell us on Discord.</p></details>
+		</div>
+	</section>
+
+	<div class="cta reveal">
+		<img src="img/shots/knight_aura_1280.webp" alt="" loading="lazy">
+		<div class="in"><h2>The world is open. Come test it.</h2><p>Join the community, create your account in a minute and help shape the game during the Open Beta.</p>
+			<div class="btns"><a class="btn discord" href="https://discord.gg/uRQegcCYSs" data-discord target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7ZM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Join the Discord</a><a class="btn" href="https://www.youtube.com/channel/UCmr88ij8mF-lviHi0ru9C0g" data-youtube target="_blank" rel="noopener">YouTube</a></div>
+		</div>
+	</div>
+</div>
+</main>
 <footer>
 	<div class="wrap">
-		<a href="https://www.youtube.com/channel/UCmr88ij8mF-lviHi0ru9C0g" target="_blank" rel="noopener">YouTube</a> · <a href="https://discord.gg/uRQegcCYSs">Discord</a><br><b>Thor Project</b> é um projeto de fã, não oficial, sem relação com a Gravity ou a Gungho. Ragnarok Online é marca de seus respectivos donos.
-		Os arquivos do jogo original não são distribuídos aqui. As informações desta página mudam durante o beta.
+		<div class="row">
+			<a class="brand" href=""><img src="img/logo_96.webp" alt="" width="36" height="36">THOR PROJECT</a>
+			<div class="links"><a href="https://discord.gg/uRQegcCYSs" data-discord target="_blank" rel="noopener">Discord</a><a href="https://www.youtube.com/channel/UCmr88ij8mF-lviHi0ru9C0g" data-youtube target="_blank" rel="noopener">YouTube</a></div>
+		</div>
+		<p><b>Thor Project</b> is an unofficial, non-profit fan project, not affiliated with Gravity Co., Ltd. or GungHo. Ragnarok Online is a trademark of its respective owners. No original game files are distributed here. Information on this page may change during the beta.</p>
 	</div>
 </footer>
-<script src="data/data.js"></script>
-<script src="data/media.js"></script>
-<script src="js/app.js"></script>
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
